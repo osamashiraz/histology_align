@@ -539,12 +539,6 @@ not that the tool cannot do it.
 - **One package for the same section and a neighbouring one, H&E and IF**, with the evidence on public data in this
   repository: sub-micron agreement with 10x's published alignments on four same-section H&Es and two IFs, and 13 µm from
   a hand alignment on a serial-section H&E.
-
-PHARAOH is the closest tool: it also aligns the in situ DAPI image to an H&E of the same or an adjacent section on a CPU,
-with quality gates. Its documentation does not mention the Xenium Explorer and QuPath steps above. histology_align
-does no non-rigid warping, which VALIS, wsireg and STalign do. A side-by-side run on the same public data has not been
-done ([Future directions](#future-directions)).
-
 ## Limitations
 
 - One transform per image: local stretching, folds and tears are not corrected. Where cell-level overlay matters in a
