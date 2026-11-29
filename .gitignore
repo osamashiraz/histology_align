@@ -1,0 +1,20 @@
+# Python / OS
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+.DS_Store
+._*
+
+# Test crops (about 2.5 GB): distributed as release files, never in the git history
+examples/data/*
+!examples/data/README.md
+!examples/data/download_public.py
+
+# Anything with original sample names or local paths — never commit
+*PRIVATE*
+benchmarks/private/
+*.log

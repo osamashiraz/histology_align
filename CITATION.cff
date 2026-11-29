@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use histology_align, please cite it as below."
+title: "histology_align: alignment of H&E and IF images to the DAPI image of an in situ run"
+type: software
+authors:
+  - family-names: Shah
+    given-names: Osama Shiraz
+    orcid: "https://orcid.org/0000-0003-4756-4535"
+version: 0.4.1
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/osamashiraz/histology_align"

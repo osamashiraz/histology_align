@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "histology-align"
+version = "0.4.1"
+description = "Align H&E and IF images (same or serial section) to the DAPI image of an in situ run such as 10x Xenium"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-image>=0.22",
+    "opencv-python-headless>=4.8",
+    "tifffile>=2023.2.28",
+    "imagecodecs",
+    "matplotlib",
+    "joblib",
+    "openpyxl",
+]
+
+[project.scripts]
+histology-align = "histology_align.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/osamashiraz/histology_align"
+Documentation = "https://github.com/osamashiraz/histology_align/tree/main/docs"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+notebooks = ["nbformat", "nbconvert", "ipykernel"]
+napari = ["napari[all]"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+histology_align = ["*.groovy"]

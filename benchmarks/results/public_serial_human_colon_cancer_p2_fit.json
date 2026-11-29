@@ -1,0 +1,24 @@
+{
+ "M_moving_px_to_xenium_px": [
+  [
+   0.019478597421611087,
+   1.275145475950659,
+   -559.521633198499
+  ],
+  [
+   -1.2770323460753181,
+   0.01177687633907265,
+   84732.46645848137
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "signal": "auto->dapi",
+ "status": "CHECK",
+ "moving_file": "serial_he_image_pyramid.ome.tif",
+ "moving_um_per_px": 0.2738121503969019,
+ "histology_align": "0.4.1"
+}

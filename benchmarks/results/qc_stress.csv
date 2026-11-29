@@ -1,0 +1,161 @@
+data,image,scope,perturbation,true_error_median_um,status,reasons,n_keypoints,keypoint_inlier_fraction,tile_residual_p90_um,tissue_overlap,signal_overlap_iou,time_s
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,none,3.865352482534945e-13,PASS,,0,,,1.0,0.7409268694653033,0.4
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,shift 5 um,4.999999999999898,PASS,,0,,,1.0,0.5937214458240957,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,shift 20 um,19.999999999999783,CHECK,"nuclei of the two images do not coincide (overlap 0.34, chance is about 0.25)",0,,,1.0,0.3445076861022722,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,shift 50 um,49.99999999999994,CHECK,"nuclei of the two images do not coincide (overlap 0.29, chance is about 0.25)",0,,,0.9998296237328265,0.29170780995246515,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,shift 100 um,99.99999999999989,CHECK,"nuclei of the two images do not coincide (overlap 0.24, chance is about 0.25)",0,,,0.9996856851622834,0.24367797031755245,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,shift 300 um,299.99999999999983,CHECK,"nuclei of the two images do not coincide (overlap 0.24, chance is about 0.25)",0,,,0.9664681881071491,0.23957722152897717,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,shift 1000 um,999.9999999999998,FAIL,"low tissue overlap; nuclei of the two images do not coincide (overlap 0.21, chance is about 0.25)",0,,,0.517444335126611,0.20896893755809767,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,turn 1 deg,9.439427338746917,PASS,,0,,,1.0,0.4699925520377363,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,turn 3 deg,28.31540667523218,CHECK,"nuclei of the two images do not coincide (overlap 0.35, chance is about 0.25)",0,,,0.9999882499126087,0.3533142666389989,0.1
+mouse_brain,public_mouse_brain_r1,1.5 mm crop,turn 10 deg,94.27570666209462,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,0.9982756746753304,0.27386731964161865,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,none,1.9326762412674725e-13,PASS,,0,,,1.0,0.8191152631855538,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,shift 5 um,4.999999999999898,PASS,,0,,,1.0,0.6323924706804175,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,shift 20 um,19.999999999999783,CHECK,"nuclei of the two images do not coincide (overlap 0.37, chance is about 0.25)",0,,,1.0,0.3684341767956137,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,shift 50 um,49.99999999999994,CHECK,"nuclei of the two images do not coincide (overlap 0.32, chance is about 0.25)",0,,,0.9998535333160314,0.31921093596550115,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,shift 100 um,99.99999999999989,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,0.9996993578592224,0.2723617578950047,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,shift 300 um,299.99999999999983,CHECK,"nuclei of the two images do not coincide (overlap 0.24, chance is about 0.25)",0,,,0.9687460653138626,0.24209544261381044,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,shift 1000 um,999.9999999999998,FAIL,"low tissue overlap; nuclei of the two images do not coincide (overlap 0.22, chance is about 0.25)",0,,,0.5633794477416478,0.22432322133043123,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,turn 1 deg,9.439427338747107,PASS,,0,,,1.0,0.49745931070284083,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,turn 3 deg,28.31540667523223,CHECK,"nuclei of the two images do not coincide (overlap 0.36, chance is about 0.25)",0,,,1.0,0.3601165468756612,0.1
+mouse_brain,public_mouse_brain_r2,1.5 mm crop,turn 10 deg,94.2757066620947,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,0.9993036408534125,0.2819782348584126,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,none,2.733216952076716e-13,PASS,,0,,,1.0,0.7740981667652277,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,shift 5 um,4.999999999999801,PASS,,0,,,1.0,0.5776907515768143,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,shift 20 um,19.999999999999783,CHECK,"nuclei of the two images do not coincide (overlap 0.31, chance is about 0.25)",0,,,1.0,0.31338927398759575,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,shift 50 um,49.999999999999844,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,1.0,0.2747442013302664,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,shift 100 um,99.99999999999989,CHECK,"nuclei of the two images do not coincide (overlap 0.25, chance is about 0.25)",0,,,1.0,0.24741507875347196,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,shift 300 um,299.99999999999983,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,0.9802851237479464,0.2647839186940684,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,shift 1000 um,999.9999999999998,FAIL,"low tissue overlap; nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,0.8969877186191364,0.2802931586823792,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,turn 1 deg,9.439427338747029,PASS,,0,,,1.0,0.45476646149071537,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,turn 3 deg,28.31540667523205,CHECK,"nuclei of the two images do not coincide (overlap 0.32, chance is about 0.25)",0,,,1.0,0.3213103875550179,0.1
+mouse_brain,public_mouse_brain_r3,1.5 mm crop,turn 10 deg,94.2757066620948,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,1.0,0.2712259420490467,0.1
+mouse_brain,whole section,whole section,none,7.73070496506989e-13,PASS,,0,,,0.9991518044771313,0.4839474076997567,1.1
+mouse_brain,whole section,whole section,shift 5 um,4.999999999999318,PASS,,0,,,0.9991402897445388,0.46744725955363303,1.0
+mouse_brain,whole section,whole section,shift 20 um,19.99999999999959,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9991015121891911,0.3042229626400173,1.0
+mouse_brain,whole section,whole section,shift 50 um,49.99999999999936,CHECK,"nuclei of the two images do not coincide (overlap 0.29, chance is about 0.25)",0,,,0.9987543768683924,0.28803717744210927,1.1
+mouse_brain,whole section,whole section,shift 100 um,99.9999999999995,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,0.9972569536284785,0.2788415482843367,1.0
+mouse_brain,whole section,whole section,shift 300 um,299.99999999999926,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,0.9866413861841496,0.2716977202973591,1.0
+mouse_brain,whole section,whole section,shift 1000 um,999.9999999999989,FAIL,"low tissue overlap; nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,0.8908179828965581,0.2675918196779846,1.0
+mouse_brain,whole section,whole section,turn 1 deg,37.66744438672829,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9990405518401728,0.3018072754776008,1.0
+mouse_brain,whole section,whole section,turn 3 deg,112.99085929173197,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,0.9939117544760983,0.27969874388147237,1.0
+mouse_brain,whole section,whole section,turn 10 deg,376.20131076566594,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,0.9670358606026472,0.2634355261046364,1.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,none,2.8990143619012086e-13,PASS,,0,,,0.9964286750607684,0.7924216413005811,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,shift 5 um,4.999999999999994,PASS,,0,,,0.9964085863579851,0.6334175450823243,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,shift 20 um,19.999999999999975,PASS,,0,,,0.9957858365717066,0.41361404566915777,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,shift 50 um,50.000000000000036,CHECK,"nuclei of the two images do not coincide (overlap 0.35, chance is about 0.25)",0,,,0.995042554568729,0.35328984761956317,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,shift 100 um,99.99999999999999,CHECK,"nuclei of the two images do not coincide (overlap 0.35, chance is about 0.25)",0,,,0.9945381049210625,0.3471319560655365,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.32, chance is about 0.25)",0,,,0.9941162421626158,0.321287109816576,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9625896191384596,0.3028825552711733,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,turn 1 deg,9.439427338747112,PASS,,0,,,0.9956697685111816,0.5159171298635674,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,turn 3 deg,28.315406675232275,PASS,,0,,,0.9942367743793149,0.3938275122966561,0.1
+human_pancreas,public_human_pancreas_r1,1.5 mm crop,turn 10 deg,94.27570666209488,CHECK,"nuclei of the two images do not coincide (overlap 0.32, chance is about 0.25)",0,,,0.9934934923763373,0.32433180103239023,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,none,2.733216952076716e-13,PASS,,0,,,0.9881834348632185,0.5422842944049353,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,shift 5 um,5.000000000000043,PASS,,0,,,0.9884477832232672,0.4513366810832777,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,shift 20 um,19.999999999999975,CHECK,"nuclei of the two images do not coincide (overlap 0.32, chance is about 0.25)",0,,,0.9881914940046642,0.3235138410136351,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,shift 50 um,50.000000000000085,CHECK,"nuclei of the two images do not coincide (overlap 0.31, chance is about 0.25)",0,,,0.9889410495385886,0.3115900843789621,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,shift 100 um,99.99999999999999,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9934964223554438,0.29933502920616406,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,0.9755186092207222,0.2823691342298518,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,1.0,0.2638035431434445,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,turn 1 deg,9.439427338747189,CHECK,"nuclei of the two images do not coincide (overlap 0.38, chance is about 0.25)",0,,,0.9879982141100441,0.3755830943894551,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,turn 3 deg,28.31540667523224,CHECK,"nuclei of the two images do not coincide (overlap 0.32, chance is about 0.25)",0,,,0.986049936306697,0.322183895212519,0.1
+human_pancreas,public_human_pancreas_r2,1.5 mm crop,turn 10 deg,94.2757066620948,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9814393199788441,0.2974431719890669,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,none,9.663381206337362e-14,PASS,,0,,,0.9754083272999472,0.7834990666354884,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,shift 5 um,4.999999999999994,PASS,,0,,,0.9743448151738637,0.5948737214429,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,shift 20 um,19.999999999999975,CHECK,"nuclei of the two images do not coincide (overlap 0.36, chance is about 0.25)",0,,,0.9667693364911463,0.3582445443844134,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,shift 50 um,50.000000000000036,CHECK,"nuclei of the two images do not coincide (overlap 0.31, chance is about 0.25)",0,,,0.9510702613376528,0.30865691087173996,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,shift 100 um,99.99999999999993,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,0.9382958445308889,0.2816021735972864,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,0.911939150744663,0.256312972687756,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.25, chance is about 0.25)",0,,,0.940239173175087,0.2506009832502842,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,turn 1 deg,9.439427338747189,PASS,,0,,,0.9729111190192782,0.47427392009435354,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,turn 3 deg,28.315406675232317,CHECK,"nuclei of the two images do not coincide (overlap 0.36, chance is about 0.25)",0,,,0.9616583426390645,0.3604537264339182,0.1
+human_pancreas,public_human_pancreas_r3,1.5 mm crop,turn 10 deg,94.27570666209476,CHECK,"nuclei of the two images do not coincide (overlap 0.29, chance is about 0.25)",0,,,0.9395127478290036,0.2921714510511097,0.1
+human_pancreas,whole section,whole section,none,0.0,PASS,,0,,,0.9180412169605424,0.803760674759007,0.8
+human_pancreas,whole section,whole section,shift 5 um,5.000000000000091,PASS,,0,,,0.9177383337051338,0.7234939754147254,0.8
+human_pancreas,whole section,whole section,shift 20 um,20.000000000000362,PASS,,0,,,0.9142030858675179,0.5000566841168985,0.8
+human_pancreas,whole section,whole section,shift 50 um,50.000000000000135,PASS,,0,,,0.9047787480365483,0.4494853544162669,0.8
+human_pancreas,whole section,whole section,shift 100 um,100.00000000000027,CHECK,low tissue overlap,0,,,0.8985789554782313,0.41583033964538424,0.8
+human_pancreas,whole section,whole section,shift 300 um,300.00000000000006,FAIL,"low tissue overlap; nuclei of the two images do not coincide (overlap 0.37, chance is about 0.25)",0,,,0.8868817283433873,0.3692495562508825,0.8
+human_pancreas,whole section,whole section,shift 1000 um,999.9999999999997,FAIL,"low tissue overlap; nuclei of the two images do not coincide (overlap 0.31, chance is about 0.25)",0,,,0.868891564110997,0.314825890236926,0.8
+human_pancreas,whole section,whole section,turn 1 deg,29.60703976551515,PASS,,0,,,0.9092757709494251,0.483035833375815,0.8
+human_pancreas,whole section,whole section,turn 3 deg,88.81210070541952,PASS,,0,,,0.9006662511700216,0.42486803460034656,0.8
+human_pancreas,whole section,whole section,turn 10 deg,295.69850965525103,CHECK,"nuclei of the two images do not coincide (overlap 0.36, chance is about 0.25)",0,,,0.9012529293663369,0.3627481208953993,0.8
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,none,1.9326762412674725e-13,PASS,,0,,,0.9999001517337047,0.7283960100938327,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,shift 5 um,4.999999999999994,PASS,,0,,,0.9998983687289494,0.5189360696685344,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,shift 20 um,19.999999999999975,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9998520106053123,0.2970692000830124,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,shift 50 um,50.000000000000036,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,0.9999001517337047,0.2685704620415527,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,shift 100 um,99.99999999999989,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,0.9999072837527258,0.2627502700882522,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.25, chance is about 0.25)",0,,,0.9971065299860429,0.24820743543300317,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.25, chance is about 0.25)",0,,,1.0,0.2517106712507093,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,turn 1 deg,9.439427338747107,PASS,,0,,,0.9998983687289494,0.38694117828358326,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,turn 3 deg,28.31540667523224,CHECK,"nuclei of the two images do not coincide (overlap 0.29, chance is about 0.25)",0,,,0.9999001517337047,0.29020049715725826,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r1,1.5 mm crop,turn 10 deg,94.27570666209475,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,0.9998983687289494,0.2619641209578588,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,none,1.9326762412674725e-13,PASS,,0,,,1.0,0.6865239242788236,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,shift 5 um,4.999999999999946,PASS,,0,,,0.9999733218083545,0.4916022791682826,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,shift 20 um,19.999999999999975,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,1.0,0.28163137433604374,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,shift 50 um,49.99999999999999,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,1.0,0.26481591307060764,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,shift 100 um,99.99999999999989,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,1.0,0.25654450261780104,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.25, chance is about 0.25)",0,,,0.9995579141552977,0.2466893471780494,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.25, chance is about 0.25)",0,,,0.9991545267611416,0.24747732363442815,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,turn 1 deg,9.439427338747112,CHECK,"nuclei of the two images do not coincide (overlap 0.37, chance is about 0.25)",0,,,1.0,0.37134916378175437,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,turn 3 deg,28.31540667523227,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,1.0,0.2829321556966464,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r2,1.5 mm crop,turn 10 deg,94.27570666209475,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,1.0,0.2597878517257694,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,none,1.9326762412674725e-13,PASS,,0,,,1.0,0.7118597644480964,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,shift 5 um,4.999999999999898,PASS,,0,,,1.0,0.48316606516042915,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,shift 20 um,19.99999999999993,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,1.0,0.28022395384365906,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,shift 50 um,49.99999999999994,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,1.0,0.2684131306127281,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,shift 100 um,99.99999999999989,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,1.0,0.25797767508952607,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.25, chance is about 0.25)",0,,,0.9997214773714017,0.2520798437404355,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,0.9994669973837584,0.2640023369998764,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,turn 1 deg,9.43942733874722,CHECK,"nuclei of the two images do not coincide (overlap 0.37, chance is about 0.25)",0,,,1.0,0.36506761634926316,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,turn 3 deg,28.31540667523227,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,1.0,0.28069396537003516,0.1
+human_pancreatic_cancer,public_human_pancreatic_cancer_r3,1.5 mm crop,turn 10 deg,94.27570666209473,CHECK,"nuclei of the two images do not coincide (overlap 0.26, chance is about 0.25)",0,,,1.0,0.25983722903000933,0.1
+human_pancreatic_cancer,whole section,whole section,none,3.865352482534945e-13,PASS,,0,,,0.9987649596002389,0.7658930420919795,0.8
+human_pancreatic_cancer,whole section,whole section,shift 5 um,4.999999999999898,PASS,,0,,,0.9987704173372293,0.6974285050093709,0.8
+human_pancreatic_cancer,whole section,whole section,shift 20 um,20.00000000000017,PASS,,0,,,0.9987604114860804,0.5472394101119681,0.8
+human_pancreatic_cancer,whole section,whole section,shift 50 um,49.99999999999975,PASS,,0,,,0.9987258458184752,0.5190411768029818,0.8
+human_pancreatic_cancer,whole section,whole section,shift 100 um,100.00000000000007,PASS,,0,,,0.9981266317780829,0.5021470605554519,0.8
+human_pancreatic_cancer,whole section,whole section,shift 300 um,299.99999999999966,PASS,,0,,,0.9834243979490734,0.47451454191307396,0.8
+human_pancreatic_cancer,whole section,whole section,shift 1000 um,999.9999999999989,PASS,,0,,,0.9128460802191827,0.4189658559678087,0.8
+human_pancreatic_cancer,whole section,whole section,turn 1 deg,38.93964586087191,PASS,,0,,,0.9985778047026136,0.5238082649669872,0.8
+human_pancreatic_cancer,whole section,whole section,turn 3 deg,116.8070761892687,PASS,,0,,,0.9880395967914873,0.47464257952789995,0.8
+human_pancreatic_cancer,whole section,whole section,turn 10 deg,388.9073456433456,PASS,,0,,,0.9135806006557926,0.39120756455316663,0.8
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,none,1.9326762412674725e-13,PASS,,0,,,0.9991790625250966,0.7952103787096028,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,shift 5 um,4.999999999999898,PASS,,0,,,0.9990506001563297,0.6029522818916262,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,shift 20 um,19.999999999999975,CHECK,"nuclei of the two images do not coincide (overlap 0.36, chance is about 0.25)",0,,,0.9983208662260353,0.35762987992517953,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,shift 50 um,49.99999999999994,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.99779467477247,0.30235842640372534,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,shift 100 um,99.99999999999989,CHECK,"nuclei of the two images do not coincide (overlap 0.29, chance is about 0.25)",0,,,0.9974648565290641,0.2926614175037846,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.27, chance is about 0.25)",0,,,0.9971143570295902,0.2733950977118505,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.18, chance is about 0.25)",0,,,0.9962786937797042,0.177332426351316,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,turn 1 deg,9.439427338747107,PASS,,0,,,0.9987684707083435,0.47054978954798565,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,turn 3 deg,28.31540667523231,CHECK,"nuclei of the two images do not coincide (overlap 0.35, chance is about 0.25)",0,,,0.9977111798412298,0.34818938166043006,0.1
+human_breast_cancer,public_human_breast_cancer_r1,1.5 mm crop,turn 10 deg,94.27570666209476,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9972218316080205,0.2982179794535368,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,none,9.663381206337362e-14,PASS,,0,,,0.9981182658984735,0.8091543208635696,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,shift 5 um,4.999999999999994,PASS,,0,,,0.9973626661048104,0.6542475563087488,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,shift 20 um,19.999999999999975,PASS,,0,,,0.9931451114872965,0.4426961104912861,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,shift 50 um,50.000000000000036,PASS,,0,,,0.9863683258378803,0.3855959602180004,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,shift 100 um,99.99999999999999,CHECK,"nuclei of the two images do not coincide (overlap 0.36, chance is about 0.25)",0,,,0.9832823545652032,0.3562059986498216,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.30, chance is about 0.25)",0,,,0.9809690891422552,0.30448772766934423,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.35, chance is about 0.25)",0,,,0.9965000773852236,0.3456937799043062,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,turn 1 deg,9.439427338747189,PASS,,0,,,0.9963800231039168,0.5453562046051615,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,turn 3 deg,28.31540667523227,PASS,,0,,,0.9925057578157354,0.4296107328819999,0.1
+human_breast_cancer,public_human_breast_cancer_r2,1.5 mm crop,turn 10 deg,94.27570666209482,CHECK,"nuclei of the two images do not coincide (overlap 0.36, chance is about 0.25)",0,,,0.9899955681165948,0.3623771968332299,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,none,1.9326762412674725e-13,PASS,,0,,,0.9970282996432818,0.8123821951573148,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,shift 5 um,4.999999999999994,PASS,,0,,,0.9971139120095125,0.6762148832981949,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,shift 20 um,19.999999999999975,PASS,,0,,,0.9916841854934602,0.46095358063489794,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,shift 50 um,50.000000000000036,PASS,,0,,,0.9867662306777646,0.4079527428483823,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,shift 100 um,99.99999999999999,CHECK,"nuclei of the two images do not coincide (overlap 0.37, chance is about 0.25)",0,,,0.983459690844233,0.3703886422189333,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,shift 300 um,300.00000000000006,CHECK,"nuclei of the two images do not coincide (overlap 0.28, chance is about 0.25)",0,,,0.9444775267538644,0.2832394667427105,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,shift 1000 um,1000.0,CHECK,"nuclei of the two images do not coincide (overlap 0.24, chance is about 0.25)",0,,,0.9430578759602828,0.24070163055765403,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,turn 1 deg,9.439427338746974,PASS,,0,,,0.9946064209274673,0.5570449363168621,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,turn 3 deg,28.31540667523213,PASS,,0,,,0.9880941736028538,0.4647817637925478,0.1
+human_breast_cancer,public_human_breast_cancer_r3,1.5 mm crop,turn 10 deg,94.27570666209478,PASS,,0,,,0.9874796670630203,0.39663070601234,0.1
+human_breast_cancer,whole section,whole section,none,7.73070496506989e-13,PASS,,0,,,0.9740734325107047,0.7863937035987483,1.6
+human_breast_cancer,whole section,whole section,shift 5 um,5.000000000000091,PASS,,0,,,0.9739550861074766,0.6950845035648127,1.6
+human_breast_cancer,whole section,whole section,shift 20 um,20.000000000000362,PASS,,0,,,0.9692477862941642,0.4905462995685896,1.6
+human_breast_cancer,whole section,whole section,shift 50 um,49.99999999999975,PASS,,0,,,0.9582236094683293,0.446800618411589,1.6
+human_breast_cancer,whole section,whole section,shift 100 um,100.00000000000027,PASS,,0,,,0.9512548355084168,0.41797152770934826,1.6
+human_breast_cancer,whole section,whole section,shift 300 um,299.99999999999966,CHECK,"nuclei of the two images do not coincide (overlap 0.37, chance is about 0.25)",0,,,0.9421907572120232,0.37276005235659626,1.6
+human_breast_cancer,whole section,whole section,shift 1000 um,999.9999999999997,CHECK,"nuclei of the two images do not coincide (overlap 0.32, chance is about 0.25)",0,,,0.908017847607298,0.3171896455986254,1.6
+human_breast_cancer,whole section,whole section,turn 1 deg,40.43482343293826,PASS,,0,,,0.9586244886256324,0.4576549243823098,1.6
+human_breast_cancer,whole section,whole section,turn 3 deg,121.29215345989591,PASS,,0,,,0.9421199036391409,0.4093069968267251,1.6
+human_breast_cancer,whole section,whole section,turn 10 deg,403.8403407428805,CHECK,"nuclei of the two images do not coincide (overlap 0.35, chance is about 0.25)",0,,,0.9139134533312957,0.35428015998780643,1.6
