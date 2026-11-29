@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/osamashiraz/histology_align/actions/workflows/tests.yml/badge.svg)](https://github.com/osamashiraz/histology_align/actions/workflows/tests.yml)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24663559.svg)](https://doi.org/10.5281/zenodo.24663559)
+
 `histology_align` puts stained images into the pixel grid of an in situ transcriptomics run, so that what you see or draw on
 the H&E or IF lands on the measured cells. The fixed image is the run's **DAPI image**; the moving images are OME-TIFFs:
 
