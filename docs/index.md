@@ -42,7 +42,7 @@ transform + keypoints
 | `write_registered_ome_tiff(res, path)` | the moving image in the Xenium pixel grid (pyramidal OME-TIFF) |
 | `run_batch(sample_sheet, out_root)` | all images of a sample sheet, with a QC summary table |
 | `make_qupath_projects(out_root, channel_colors=, channel_names=)` | one QuPath project per sample for the review; channel names and colours can be set |
-| `calibrate_xe_conventions(matrix_csv, keypoints_csv)` | check Xenium Explorer's matrix direction on one hand alignment (default: added image -> in situ image, as in 41 hand alignments) |
+| `calibrate_xe_conventions(matrix_csv, keypoints_csv)` | check Xenium Explorer's matrix direction on one hand alignment (default: added image -> in situ image, as in the matrices 10x published) |
 | `load_landmark_pairs`, `refit_from_landmarks`, `rewrite_after_refit` | re-fit after keypoints were edited by hand (Explorer or QuPath); every output is written again with a QC of the new fit |
 | `segment_tissue_pieces`, `align_pieces` | one fit per tissue piece |
 | `crop_case`, `warp_to_fixed`, `local_residuals`, `side_by_side` | cut test crops, check a fit locally, draw before / after panels |
@@ -58,4 +58,4 @@ Figures on these pages are drawn by `python docs/make_figures.py` and by the ben
 Versions 0.3.0 and 0.4.0 were checked by AI review agents (code; documentation against the result tables; tissue
 imaging; spatial transcriptomics use). Versions 0.4.0 and 0.4.1 fix the code errors those reviews found (each with a test)
 and re-run every benchmark; the list is in [CHANGES](../CHANGES.md). Version 0.4.1 itself has not been reviewed again. No
-human other than the author has reviewed the package.
+one else has reviewed the package yet.

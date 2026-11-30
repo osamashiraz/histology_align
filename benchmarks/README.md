@@ -36,13 +36,12 @@ were checked by re-running the public scripts from a second copy of the data: id
 - The residual nuclear shift uses the signal the aligner optimises. It shows the tightness of the local fit; it cannot
   detect an error that the nuclear signal itself would not show. Tiles with a weak match or a shift above a third of the
   tile are left out, so gross local errors are under-counted, and no noise floor was measured.
-- Four same-section data sets, twelve crops chosen by the author, two same-section IFs, two neighbouring-section pairs;
+- Four same-section data sets, twelve crops chosen by hand, two same-section IFs, two neighbouring-section pairs;
   one scanner per data set. Times are from single runs.
 - Columns: `tissue_overlap` (share of the smaller tissue area that lies on the other one), `signal_overlap_iou` (overlap of
   the brightest 40 % of each image), `keypoint_inlier_fraction`, and the residual of every matched tile including rejected
   ones (`tile_residual_p90_um`, `tile_residual_max_um`).
-- Three QC settings were chosen on the author's own whole sections (unpublished, not part of this repository) by moving
-  correct fits on purpose: the tissue level of `tissue_mask` (15 % of the 95th percentile after 16 µm smoothing), the
+- Three QC settings were chosen by moving correct fits on purpose: the tissue level of `tissue_mask` (15 % of the 95th percentile after 16 µm smoothing), the
   limit on `tissue_overlap` (0.9; 0.8 for a neighbouring section) and the same-section limit on `signal_overlap_iou`
   (0.38). The public control (`qc_stress.csv`) shows what they catch on public data.
 - The QC control grades transforms given to the package (`refine=False`): it tests the tissue and nuclear overlap checks

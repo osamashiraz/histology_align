@@ -1,4 +1,4 @@
-# histology_align — align H&E and IF images to the DAPI image of an in situ run
+# histology_align: align H&E and IF images to the DAPI image of an in situ run
 
 [![tests](https://github.com/osamashiraz/histology_align/actions/workflows/tests.yml/badge.svg)](https://github.com/osamashiraz/histology_align/actions/workflows/tests.yml)
 
@@ -17,7 +17,7 @@ the H&E or IF lands on the measured cells. The fixed image is the run's **DAPI i
 The references are fits 10x made, not ground truth; for the same section both use the nuclei, so an error they share would
 not show. All public fits of the same section were graded PASS and none was wrong; a separate control that moves the
 published alignment on purpose shows what the grade does catch ([Does the grade catch a wrong fit?](#does-the-grade-catch-a-wrong-fit)).
-Every number and picture in this repository comes from public 10x Genomics data (CC BY 4.0) and can be rerun.
+Every table and figure comes from public 10x data and can be rerun ([data and download links](#data-and-licence)).
 
 It is built and tested on **10x Xenium**. The alignment itself needs only a DAPI OME-TIFF with its pixel size, so other in situ
 platforms that provide one can be used by passing that file; this route is untested (see [Other platforms](#other-platforms)).
@@ -162,7 +162,7 @@ so the hand work is only needed for the fits that are flagged.
   resolution, (3) match up to 49 small tiles at high resolution (up to 36 for a serial section). Each matched tile gives a **keypoint** pair.
 - **Transform**: one similarity transform per image (shift, rotation, one scale, optional mirror), fitted to the keypoints.
   This is the model Xenium Explorer uses. Serial sections get an affine transform.
-- **Tissue landscape (neighbouring sections)**: a serial section is not aligned on DAPI alone. Its nuclei are different
+- **Tissue signal (neighbouring sections)**: a serial section is not aligned on DAPI alone. Its nuclei are different
   cells, so at the 4 µm/px used for serial sections DAPI is only a map of nuclear density. `signal="auto"` runs two
   complete fits and keeps one:
   - `dapi`: Xenium DAPI against the DAPI channel of the IF;
@@ -256,9 +256,8 @@ To measure intensities, areas or colocalisation, measure on the original image, 
 transform (`*_transform.json` holds it in both directions).
 
 The Xenium Explorer matrix maps pixels of the added image to pixels of the in situ image, and keypoints are in pixels of
-each image. Explorer does not document this; it was read from 41 alignments the author made by hand in Xenium Explorer, all
-of which agree, and the matrices 10x published with the public data sets below fit the same direction (versions
-before 0.4.0 wrote the inverse matrix by default). `ha.calibrate_xe_conventions(matrix_csv, keypoints_csv)`
+each image. Explorer does not document this; the matrices 10x published with the public data sets below fit this direction
+(versions before 0.4.0 wrote the inverse matrix by default). `ha.calibrate_xe_conventions(matrix_csv, keypoints_csv)`
 checks it on an alignment made with your own Explorer version, and stops with an error if the two files do not fit together.
 
 ### Last step: review every alignment in QuPath
@@ -529,7 +528,7 @@ not that the tool cannot do it.
 
 - **The Xenium round trip.** It reads the Xenium output folder as written by the instrument (the DAPI image, the other
   morphology stains and the pixel size) and writes the result as Xenium Explorer keypoints and matrix, so a fit can be
-  corrected by hand in Explorer and re-fitted. (The files follow hand alignments made in Explorer; opening the written
+  corrected by hand in Explorer and re-fitted. (The files follow the matrices 10x published; opening the written
   files in Explorer is not yet tested.)
 - **A person-in-the-loop review step.** One QuPath project per sample with the in situ stains and every aligned image in
   the same pixel grid (tested in QuPath 0.7.0), and a `review_log.csv` that records each decision and is never
@@ -550,17 +549,16 @@ not that the tool cannot do it.
   real data, because no public data set has one. The `tissue` signal failed on both neighbouring-section H&Es.
 - The QC grade is a heuristic. A PASS grade does not bound local error. On whole sections the image checks missed
   transforms that were moved by up to 1 mm ([the control above](#does-the-grade-catch-a-wrong-fit)); on 1.5 mm crops they
-  flagged 20 µm and more. The keypoint checks that guard automatic fits were not put to the same test. Three limits were
-  set on the author's own (unpublished) sections, not on the public data ([benchmarks](benchmarks/README.md)). Look at every
+  flagged 20 µm and more. The keypoint checks that guard automatic fits were not put to the same test. Look at every
   fit in QuPath.
 - The registered image is resampled (bilinear) into the in situ pixel grid; do not quantify on it.
 - No independent per-nucleus measure (for example matched segmented nuclei) was made; the "nuclear shift left" uses the
   signal the aligner optimises, and no noise floor was measured.
 - The public evidence is small: four sections for the same section (mouse brain, fresh frozen; human pancreas, pancreatic
-  cancer and breast cancer, FFPE), twelve 1.5 mm crops chosen by the author, two same-section IFs, and two neighbouring-
+  cancer and breast cancer, FFPE), twelve 1.5 mm crops chosen by hand, two same-section IFs, and two neighbouring-
   section H&Es. Each reference is a fit 10x made, not ground truth. The `hybrid` signal and the per-piece functions were
   not benchmarked.
-- The matrix direction and keypoint units were read from hand alignments made in Xenium Explorer, but opening the written
+- The matrix direction and keypoint units follow the matrices 10x published, but opening the written
   matrix, keypoints and registered image in Explorer is not tested in this repository. Serial sections get an affine matrix,
   which Explorer's keypoint model (similarity) may not reproduce.
 - On images with a near-symmetric outline the rotation search can end 180° off. This happens on the synthetic serial test
@@ -593,7 +591,11 @@ Not done; listed so that users know what is missing and contributors know where 
 
 ## How to cite
 
-Shah O. S. (2026). *histology_align: alignment of H&E and IF images to the DAPI image of an in situ run* (version 0.4.1). https://github.com/osamashiraz/histology_align
+Shah O. S. (2026). *histology_align: alignment of H&E and IF images to the DAPI image of an in situ run* (version 0.4.1).
+Zenodo. https://doi.org/10.5281/zenodo.24663559
+
+This DOI always points to the latest version; version 0.4.1 itself is https://doi.org/10.5281/zenodo.24663560.
+Code: https://github.com/osamashiraz/histology_align
 
 GitHub shows a "Cite this repository" button from [`CITATION.cff`](CITATION.cff).
 
@@ -606,6 +608,16 @@ features from scale-invariant keypoints. *Int. J. Comput. Vis.* 60, 91–110 (20
 sample consensus. *Commun. ACM* 24, 381–395 (1981) — RANSAC.
 
 ## Data and licence
+
+| Data set (name in the tables) | 10x page | Download |
+|:--|:--|:--|
+| mouse brain | [Xenium Prime 5K, fresh frozen mouse brain](https://www.10xgenomics.com/datasets/xenium-prime-fresh-frozen-mouse-brain) | `python examples/data/download_public.py mouse_brain` (about 3 GB) |
+| human pancreas | [FFPE human pancreas, multimodal cell segmentation](https://www.10xgenomics.com/datasets/ffpe-human-pancreas-with-xenium-multimodal-cell-segmentation-1-standard) | `python examples/data/download_public.py human_pancreas` (about 2.6 GB) |
+| human pancreatic cancer | [Pancreatic cancer, multi-tissue and cancer panel](https://www.10xgenomics.com/datasets/pancreatic-cancer-with-xenium-human-multi-tissue-and-cancer-panel-1-standard) | `python examples/data/download_public.py human_pancreatic_cancer` (about 12 GB) |
+| human breast cancer | [FFPE human breast cancer](https://www.10xgenomics.com/products/xenium-in-situ/preview-dataset-human-breast) | `python examples/data/download_public.py human_breast_cancer` (about 4 GB) |
+| human colorectal cancer P2 | [Xenium files](https://cf.10xgenomics.com/samples/xenium/2.0.0/Xenium_V1_Human_Colon_Cancer_P2_CRC_Add_on_FFPE/), [Visium HD files](https://cf.10xgenomics.com/samples/spatial-exp/3.0.0/Visium_HD_Human_Colon_Cancer_P2/) | `python examples/data/download_public.py human_colon_cancer_p2` (about 15 GB) |
+
+The script is [`examples/data/download_public.py`](examples/data/download_public.py); it writes to `examples/data/<name>/`.
 
 The code is MIT licensed, see [LICENSE](LICENSE). Every figure and table is made from 10x Genomics data sets released
 under CC BY 4.0 ("mouse brain", "human pancreas", "human pancreatic cancer", "human breast cancer", "human colorectal

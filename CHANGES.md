@@ -41,7 +41,7 @@ Fixes from a code review of 0.3.0. Each fix has a test in `tests/`. Every benchm
 Results can differ from 0.3.0:
 
 - **Xenium Explorer matrix direction.** The default matrix now maps pixels of the added image to pixels of the in situ
-  image, as found in 41 of 41 alignments made by hand in Xenium Explorer. Version 0.3.0 wrote the inverse by default.
+  image, as in the matrices 10x published with the public data sets. Version 0.3.0 wrote the inverse by default.
   Files written with a calibrated conventions file (`calibrate_xe_conventions`) were already correct.
 - **Pixel-centre error.** Coordinates of a down-sampled level were converted to full resolution by a factor alone. A
   pixel of such a level is centred at `f * (x + 0.5) - 0.5`, so keypoints were shifted by `(f - 1) / 2` pixels in each
