@@ -30,9 +30,9 @@ Every fit gets a QC grade (PASS / CHECK / FAIL) and a QC picture, and the transf
 every aligned image in the same pixel grid, so each fit can be confirmed by eye, and a doubtful one corrected by hand and
 re-fitted.
 
-![histology_align: align the post-Xenium H&E or IF of the same section, and a neighbouring serial section, to the run's DAPI image, into one pixel grid](docs/img/graphical_abstract_scheme.svg)
+![histology_align: the post-Xenium H&E of the same section aligned into the DAPI pixel grid of a 10x Xenium run, with the QC grade and the QuPath review](docs/img/graphical_abstract_public_pancreatic_cancer.png)
 
-*Schematic. Worked examples on public 10x data, with the real images and QC, are in [Case studies](#case-studies-public-data) below.*
+*The method on a 1.5 mm region of public 10x human pancreatic cancer (PDA): the in situ DAPI, the H&E stained on the same section after the run, aligned into the run's pixel grid, with the QC grade and the QuPath review step. Drawn by `docs/make_graphical_abstract.py` from public data. More tissues in [Case studies](#case-studies-public-data).*
 
 ## Case studies (public data)
 
@@ -64,12 +64,13 @@ glands in stroma; region 2 was placed automatically.
 <summary><b>Human pancreatic cancer</b> (FFPE): same-section H&E and IF</summary>
 
 Whole section, H&E: 44 s, PASS, 0.26 µm from the published alignment. IF stained on the same section (aligned on its
-DAPI channel): 24 s, PASS, 0.35 µm. The three regions were placed automatically. Longer figure with the steps of the
+DAPI channel): 24 s, PASS, 0.35 µm. Region 1 is a tumour area annotated in QuPath (a GeoJSON of two polygons); regions 2
+and 3 were placed automatically. Longer figure with the steps of the
 method: [graphical abstract, pancreatic cancer](docs/img/graphical_abstract_public_pancreatic_cancer.png).
 
 | Region | Time | QC | Distance | Nuclear shift left: crop fit / published 10x |
 |---|---|---|---|---|
-| r1 | 3.6 s | PASS | 0.55 µm | 0.40 / 0.57 µm |
+| r1 (tumour, annotated) | 3.9 s | PASS | 0.56 µm | 0.19 / 0.59 µm |
 | r2 | 3.5 s | PASS | 0.46 µm | 0.13 / 0.55 µm |
 | r3 | 3.6 s | PASS | 0.44 µm | 0.25 / 0.45 µm |
 
@@ -581,7 +582,7 @@ Not done; listed so that users know what is missing and contributors know where 
 
 ## How to cite
 
-Shah O. S. (2026). *histology_align: alignment of H&E and IF images to the DAPI image of an in situ run* (version 0.4.2).
+Shah O. S. (2026). *histology_align: alignment of H&E and IF images to the DAPI image of an in situ run* (version 0.4.3).
 Zenodo. https://doi.org/10.5281/zenodo.24663559
 
 This DOI always points to the latest version; version 0.4.1 itself is https://doi.org/10.5281/zenodo.24663560.

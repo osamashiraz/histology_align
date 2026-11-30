@@ -1,5 +1,15 @@
 # Changes
 
+## 0.4.3 (2026-11-29)
+
+Figures only; no change to the code or outputs.
+
+- The top graphical abstract now shows a tumour region of public 10x human pancreatic cancer (PDA): the post-Xenium H&E
+  aligned into the Xenium DAPI grid, with the method steps and the QC grade. The earlier schematic was removed and the
+  title line dropped from the figure.
+- The pancreatic-cancer case study uses a tumour region annotated in QuPath (a GeoJSON of two polygons) as region 1, so the
+  example shows PDA rather than only acini; regions 2 and 3 stay automatic.
+
 ## 0.4.2 (2026-11-29)
 
 Documentation and figures only; the geometry, alignment and outputs are unchanged.

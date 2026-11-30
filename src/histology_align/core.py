@@ -90,7 +90,7 @@ import tifffile
 import logging
 logging.getLogger("tifffile").setLevel(logging.ERROR)   # multi-file OME pyramids are handled in PyramidImage
 
-__version__ = "0.4.2"   # 0.2.1: Xenium Explorer CSV format fix; 0.2.2: piecewise alignment (one fit per tissue piece);
+__version__ = "0.4.3"   # 0.2.1: Xenium Explorer CSV format fix; 0.2.2: piecewise alignment (one fit per tissue piece);
                         # 0.3.0: packaged as histology_align; multi-file OME pyramids read with any tifffile version
 VERBOSE = True
 

@@ -157,8 +157,6 @@ def arrow(x0, y0, x1, y1):
     bg.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=16, lw=1.6, color=MUTED))
 
 
-text(0.3, 7.25, "histology_align", 20, weight="bold")
-text(2.75, 7.17, "puts H&E and IF images onto the DAPI image of an in situ run, automatically", 14, color=MUTED)
 COLS = [(0.3, "1   Images as scanned"), (4.55, "2   Align on nuclei or tissue"), (8.55, "3   Same pixel grid as the run"),
         (12.95, "4   A person reviews it in QuPath")]
 for x, t in COLS:

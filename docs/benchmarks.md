@@ -1,7 +1,7 @@
 # Benchmarks: public 10x Genomics data
 
 Machine: MacBook Pro, Apple M3 Pro (12 cores), 36 GB, macOS; one process; images on an external SSD. histology_align
-0.4.1, single runs. How to rerun: [`benchmarks/README.md`](../benchmarks/README.md). Data and licences: README,
+0.4.2, single runs. How to rerun: [`benchmarks/README.md`](../benchmarks/README.md). Data and licences: README,
 "Data and licence". This page is written by `docs/make_benchmarks_md.py` from `benchmarks/results/`.
 
 ## What was measured
@@ -50,10 +50,10 @@ Xenium image 48274 x 13752 px (30 mm²); H&E 20562 x 71883 px at 0.137 µm/px, t
 
 | what | region | time (s) | peak memory (GB) | QC | reasons | to published 10x alignment, median (µm) | max (µm) | residual shift, crop fit (µm) | residual shift, whole-section fit (µm) | residual shift, published 10x (µm) | tissue overlap | signal overlap |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| whole section |  | 43.5 | 13.5 | PASS |  | 0.26 | 0.46 |  |  |  | 1.00 | 0.76 |
-| 1.5 mm crop | r1 | 3.6 |  | PASS |  | 0.55 | 0.82 | 0.40 | 0.43 | 0.57 | 1.00 | 0.73 |
-| 1.5 mm crop | r2 | 3.5 |  | PASS |  | 0.46 | 0.86 | 0.13 | 0.42 | 0.55 | 1.00 | 0.69 |
-| 1.5 mm crop | r3 | 3.6 |  | PASS |  | 0.44 | 0.51 | 0.25 | 0.36 | 0.45 | 1.00 | 0.72 |
+| whole section |  | 46.8 | 8.8 | PASS |  | 0.26 | 0.46 |  |  |  | 1.00 | 0.76 |
+| 1.5 mm crop | r1 | 3.9 |  | PASS |  | 0.56 | 1.03 | 0.19 | 0.52 | 0.59 | 1.00 | 0.68 |
+| 1.5 mm crop | r2 | 4.5 |  | PASS |  | 0.46 | 0.86 | 0.13 | 0.42 | 0.55 | 1.00 | 0.69 |
+| 1.5 mm crop | r3 | 4.1 |  | PASS |  | 0.44 | 0.51 | 0.25 | 0.36 | 0.45 | 1.00 | 0.72 |
 
 ### 10x human breast cancer (FFPE)
 

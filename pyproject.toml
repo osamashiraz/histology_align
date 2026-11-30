@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "histology-align"
-version = "0.4.2"
+version = "0.4.3"
 description = "Align H&E and IF images (same or serial section) to the DAPI image of an in situ run such as 10x Xenium"
 readme = "README.md"
 license = { text = "MIT" }
