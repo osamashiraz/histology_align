@@ -1,5 +1,16 @@
 # Changes
 
+## 0.4.2 (2026-11-29)
+
+Documentation and figures only; the geometry, alignment and outputs are unchanged.
+
+- The concept DOI is now in the README "How to cite" and in `CITATION.cff`.
+- A table of the public 10x data sets, with their pages and one download command each.
+- New schematic graphical abstract (illustrative; no data). The two-row data figure and the neighbouring-section panel were
+  removed from the top of the README; the real worked examples stay in the case studies.
+- Wording: "Every table and figure comes from public 10x data"; the QC-grade and reference claims were matched to what was
+  tested; the title uses a colon. The wording is first person or neutral throughout.
+
 ## 0.4.1 (2026-11-29)
 
 Fixes from an independent code review of 0.4.0 and from the new public benchmarks; each has a test (32 tests). Geometry and alignment are unchanged; every

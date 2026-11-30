@@ -276,7 +276,6 @@ if a.simple:
     bg.set_ylim(-YOFF, FH - YOFF)
     bg.axis("off")
     text(0.3, 5.68, "histology_align", 20, weight="bold")
-    text(2.75, 5.6, "H&E and IF images in the pixel grid of an in situ run", 14, color=MUTED)
     A = 1.5                                                            # inputs, as scanned
     show(bright(dapi), 0.3, 3.35, A, fpx, 500)
     show(he_raw, 0.3, 1.6, A, he_px, 500)

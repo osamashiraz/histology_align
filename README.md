@@ -30,19 +30,9 @@ Every fit gets a QC grade (PASS / CHECK / FAIL) and a QC picture, and the transf
 every aligned image in the same pixel grid, so each fit can be confirmed by eye, and a doubtful one corrected by hand and
 re-fitted.
 
-![Graphical abstract: same section and neighbouring section](docs/img/graphical_abstract_breast_simple.png)
+![histology_align: align the post-Xenium H&E or IF of the same section, and a neighbouring serial section, to the run's DAPI image, into one pixel grid](docs/img/graphical_abstract_scheme.svg)
 
-*What the package does, on a 1.5 mm region of the public 10x human breast cancer data set: the in situ DAPI, the H&E
-stained on the same section after the run, and the H&E of a neighbouring section, all put into one pixel grid. Longer
-version with the steps of the method: [breast cancer](docs/img/graphical_abstract_breast.png); the same figure for another
-public section: [human pancreatic cancer](docs/img/graphical_abstract_public_pancreatic_cancer.png). Drawn by
-`docs/make_graphical_abstract.py` from public data.*
-
-![A neighbouring-section H&E aligned to the Xenium DAPI image](docs/img/cases/public_serial_human_breast_cancer_r2.jpg)
-
-*The H&E of a neighbouring section (public 10x breast cancer), aligned from nothing to the Xenium DAPI image. Top: placed
-by the hand alignment 10x made in Xenium Explorer. Middle and bottom: placed by this package. The structures (ducts,
-tumour nests, fat, vessels) fall in the same place; the cells are other cells.*
+*Schematic. Worked examples on public 10x data, with the real images and QC, are in [Case studies](#case-studies-public-data) below.*
 
 ## Case studies (public data)
 
@@ -591,7 +581,7 @@ Not done; listed so that users know what is missing and contributors know where 
 
 ## How to cite
 
-Shah O. S. (2026). *histology_align: alignment of H&E and IF images to the DAPI image of an in situ run* (version 0.4.1).
+Shah O. S. (2026). *histology_align: alignment of H&E and IF images to the DAPI image of an in situ run* (version 0.4.2).
 Zenodo. https://doi.org/10.5281/zenodo.24663559
 
 This DOI always points to the latest version; version 0.4.1 itself is https://doi.org/10.5281/zenodo.24663560.
